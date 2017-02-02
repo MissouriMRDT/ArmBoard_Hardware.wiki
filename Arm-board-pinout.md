@@ -1,0 +1,1 @@
+[V1 pinout](https://docs.google.com/document/d/1x752dWpUWkvQj2PBhNl1jS1zoBpocGcpw6e3PYML5Uc/edit)
