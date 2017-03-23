@@ -1,1 +1,0 @@
-[V1](https://docs.google.com/a/mst.edu/document/d/1E757OKYSJQiSeD8bXgsGzqzvgYzIG4a5AoIP8PnsCl4/edit?usp=sharing)
