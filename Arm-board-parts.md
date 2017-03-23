@@ -4,8 +4,8 @@
 
 [Arm board V2 parts with data sheets](https://docs.google.com/document/d/1UgbLlOtnKaYwo_z0WiLX41U8BPScdewu1rhlG1IiT9k/edit)
 
-[Arm board V2 total BOM] (https://docs.google.com/spreadsheets/d/1mFCJJemjjJCW4rTI7IrUhimb3TN-74XPCYxPk0MjSZc/edit)
+[Arm board V2 total BOM](https://docs.google.com/spreadsheets/d/1mFCJJemjjJCW4rTI7IrUhimb3TN-74XPCYxPk0MjSZc/edit)
 
-[Gripper board V1 parts with data sheets] (https://docs.google.com/document/d/1EsfPanhXA5RdoqKWFmXj5pxdxOkdE9qAg1hLClcIyms/edit)
+[Gripper board V1 parts with data sheets](https://docs.google.com/document/d/1EsfPanhXA5RdoqKWFmXj5pxdxOkdE9qAg1hLClcIyms/edit)
 
-[Gripper board V1 total BOM] (https://docs.google.com/spreadsheets/d/1PHvjCuOJMrvfOp60u44I_QwEW6OLUhxzbJ-vOVNAujg/edit)
+[Gripper board V1 total BOM](https://docs.google.com/spreadsheets/d/1PHvjCuOJMrvfOp60u44I_QwEW6OLUhxzbJ-vOVNAujg/edit)
