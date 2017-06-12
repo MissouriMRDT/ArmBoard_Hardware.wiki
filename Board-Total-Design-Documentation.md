@@ -4,4 +4,6 @@
 
 [Arm Board V3 system overview](https://docs.google.com/document/d/1eP9XI1SImp1uSD4O65e-JoHaEkWhnL4cRJXhqQeT8wk/edit)
 
+[Arm Board V3 end of year changes log](https://docs.google.com/document/d/1jHfPxC0kr8QHpRZLs_0rV8zh0CFPXYW8vN8Gv8NpLIY/edit)
+
 [Gripper Board V1 system overview](https://docs.google.com/document/d/1E757OKYSJQiSeD8bXgsGzqzvgYzIG4a5AoIP8PnsCl4/edit)
